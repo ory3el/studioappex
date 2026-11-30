@@ -10,6 +10,15 @@
   clamp(1.25rem,4vw,2.5rem);--sh:0 30px 60px -32px
   rgba(27,35,112,.4)
 }
+
+.noscroll { overflow: hidden; scrollbar-gutter: stable; }
+body.nobodyscroll { overflow: hidden; }
+.hidden { display: none !important; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg3); }
+::-webkit-scrollbar-thumb { background: var(--blue); border-radius: 3px; }
+
 /* ===== 2. Base ===== */
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
