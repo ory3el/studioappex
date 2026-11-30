@@ -42,8 +42,19 @@ section{padding:clamp(4rem,8vw,6.5rem) 0}
 .chip{margin-bottom: auto;display:inline-block;font-size:.8rem;font-weight:600;border:1.5px dashed var(--blue);color:var(--blue);padding:.1rem .65rem;border-radius:99px}
 .cat{margin-bottom: 20px;color:var(--muted);font-size:.95rem}
 /* ===== 3. Botões ===== */
-.btn{display:inline-block;background: #000;color:#fff;text-decoration:none;font:600 1rem var(--body);padding:.9rem 1.5rem;border-radius: 150px;border: 1.5px solid #000;cursor:pointer;transition: background 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;}
+.btn{display:inline-block;background: #000;color:#fff;text-decoration:none;font:600 1rem var(--body);padding:.9rem 1.5rem;border-radius: 150px;border: 1.5px solid #000;cursor:pointer;position: relative;overflow: hidden;transition: background 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;}
 .btn:hover{background:var(--blue-d);border-color:var(--blue-d);box-shadow: 0 0 20px rgba(255,255,255,0.1);}
+
+.btn::after {
+  content:"";
+  position:absolute;
+  inset: 0;
+  background: linear-gradient(105deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(-120%);
+  transition:transform 0.7s
+}
+.btn:hover::after {transform:translateX(120%)}
+
 .btn-sm{padding:.55rem 1.1rem;font-size:.95rem;white-space:nowrap}
 .btn-ghost{background:transparent;color:var(--ink);border-color: rgba(0,0,0,0.2);}
 .btn-ghost:hover{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -251,6 +262,37 @@ dialog[open]{display:grid;grid-template-columns:1.1fr 1fr;animation:pop .25s eas
 input,textarea,select{caret-color:var(--blue);accent-color:var(--blue)}
 html{scrollbar-color:var(--blue) var(--paper)}
 a{text-underline-offset:.2em}
+
+.contact-btn{
+    display: flex;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    font-size: 15px;
+    border: none;
+    background: rgba(7, 94, 84);
+    box-shadow: 0 10px 10px rgb(0 0 0 / 10%);
+    color: #fff;
+    cursor: pointer;
+    padding: 9px 20px;
+    border-radius: 150px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: transform 0.25s, background 0.25s, color 0.2s;
+}
+.contact-btn:hover{transform: scale(1.07) translateY(-2px); background:#fff; color: rgba(7, 94, 84) }
+.contact-btn::after {
+  content:"";
+  position:absolute;
+  inset: 0;
+  background: linear-gradient(105deg,transparent 30%,rgba(0,0,0,.45) 50%,transparent 70%);
+  transform:translateX(-120%);
+  transition:transform 0.7s
+}
+.contact-btn:hover::after {transform:translateX(120%)}
+.contact-btn i{margin-left: 8px;font-size: 20px;}
+
 /* ===== 18. Responsivo ===== */
 @media (max-width:1000px){
   .contact{height: 100%}
