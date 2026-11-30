@@ -12,9 +12,9 @@
   <meta property="og:locale" content="pt_BR">
   <!-- Ao publicar: adicione <link rel="canonical"> com o domínio real e og:image -->
   <link rel="icon" href="images/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="images/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
@@ -23,7 +23,7 @@
   <script src="animations.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#sobre">Pular para o conteúdo</a>
+<!--<a class="skip" href="#sobre">Pular para o conteúdo</a>-->
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-site" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9h18M7 14h5"/></symbol>
@@ -40,11 +40,13 @@
 
 <header class="site-header" id="top">
   <div class="wrap bar">
-    <a class="logo" href="#inicio" aria-label="Studio Appex, início"><img src="images/logo-dark.png" alt="Studio Appex" width="520" height="100"></a>
+    <a class="logo" href="#inicio" aria-label="Studio Appex">
+      <img src="/images/logo.png">
+    </a>
     <nav id="menu" class="nav" aria-label="Principal">
       <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#processo">Processo</a><a href="#faq">Perguntas</a><a href="#contato">Contato</a>
     </nav>
-    <a class="btn btn-sm" href="#contato"><span class="long">Solicitar orçamento</span><span class="short">Orçamento</span></a>
+    <a class="btn btn-sm" href="#contato"><span class="long">Solicitar </span>orçamento</a>
     <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
   </div>
 </header>
@@ -95,9 +97,9 @@
     <div class="wrap">
       <h2>O que construímos</h2>
       <div class="cards3">
-        <article class="card"><svg><use href="#i-site"/></svg><h3>Sites institucionais</h3><p class="for">Para empresas que precisam apresentar marca, serviços, equipe e informações comerciais.</p><p>Várias páginas organizadas, com a identidade do negócio e contato em evidência.</p><p class="gain">Seus clientes entendem quem você é antes do primeiro contato.</p></article>
-        <article class="card"><svg><use href="#i-lp"/></svg><h3>Landing pages</h3><p class="for">Para campanhas, divulgação de produtos ou serviços e geração de contatos.</p><p>Uma página com um único objetivo: levar o visitante a pedir orçamento ou chamar no WhatsApp.</p><p class="gain">Cada visita aponta para um próximo passo claro.</p></article>
-        <article class="card"><svg><use href="#i-code"/></svg><h3>Projetos personalizados</h3><p class="for">Para empresas que precisam de funcionalidades específicas ou de uma interface própria.</p><p>Interface e recursos desenvolvidos conforme a necessidade do seu negócio.</p><p class="gain">Um site que se adapta ao seu processo, e não o contrário.</p></article>
+        <article class="card"><svg><use href="#i-site"/></svg><h3>Sites institucionais</h3><p class="for">Para empresas que precisam apresentar marca, serviços, equipe e informações comerciais.</p><p>Várias páginas organizadas, com a identidade do negócio e contato em evidência.</p><p class="gain">Seus clientes entendem quem você é antes do primeiro contato.</p><a href="#contato" data-type="Site institucional">Pedir orçamento</a></article>
+        <article class="card"><svg><use href="#i-lp"/></svg><h3>Landing pages</h3><p class="for">Para campanhas, divulgação de produtos ou serviços e geração de contatos.</p><p>Uma página com um único objetivo: levar o visitante a pedir orçamento ou chamar no WhatsApp.</p><p class="gain">Cada visita aponta para um próximo passo claro.</p><a href="#contato" data-type="Landing page">Pedir orçamento</a></article>
+        <article class="card"><svg><use href="#i-code"/></svg><h3>Projetos personalizados</h3><p class="for">Para empresas que precisam de funcionalidades específicas ou de uma interface própria.</p><p>Interface e recursos desenvolvidos conforme a necessidade do seu negócio.</p><p class="gain">Um site que se adapta ao seu processo, e não o contrário.</p><a href="#contato" data-type="Projeto personalizado">Pedir orçamento</a></article>
       </div>
       <ul class="extras" aria-label="Serviços complementares">
         <li><svg><use href="#i-care"/></svg><b>Manutenção e suporte</b><span>Atualizações e correções depois da publicação.</span></li>
@@ -175,7 +177,7 @@
       <div class="c-copy">
         <h2>Tem um projeto em mente? Vamos conversar.</h2>
         <p>Conte o que você faz e o que precisa. Ao continuar, abrimos o WhatsApp com a sua mensagem pronta, e a conversa segue por lá.</p>
-        <a class="btn btn-light" data-wa href="#contato">Chamar no WhatsApp</a>
+        <a class="btn btn-sun" data-wa href="#contato">Chamar no WhatsApp</a>
         <ul class="cinfo"><li><a data-mail href="#contato">E-mail</a></li><li><a data-ig href="#contato" target="_blank" rel="noopener">Instagram</a></li><li data-region></li></ul>
       </div>
       <form id="form" class="form" novalidate>
@@ -195,8 +197,10 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <div>
-      <a class="footer-logo" href="#inicio" aria-label="Studio Appex, início"><img src="images/logo-light.png" alt="Studio Appex" width="520" height="100"></a>
-      <p>Web design e desenvolvimento para pequenas e médias empresas.</p>
+      <a class="footer-logo" href="#inicio" aria-label="Studio Appex">
+        <img src="/images/logo2.png">
+      </a>
+      </strong><p>Web design e desenvolvimento para pequenas e médias empresas.</p>
     </div>
     <div class="footer-info"><h3>Contato</h3><a data-wa href="#contato">WhatsApp</a><a data-mail href="#contato">E-mail</a><a data-ig href="#contato" target="_blank" rel="noopener">Instagram</a><p data-region></p></div>
     <nav aria-label="Rodapé"><h3>Navegação</h3><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#portfolio">Portfólio</a><a href="#processo">Processo</a><a href="#faq">Perguntas</a><a href="#contato">Contato</a></nav>
@@ -210,6 +214,6 @@
   <div class="dc"><span class="chip">Projeto demonstrativo fictício</span><h3 id="dt"></h3><p class="cat" id="dcat"></p><dl id="dbody"></dl><a class="btn" href="#contato" id="dcta">Quero um site assim</a></div>
 </dialog>
 
-<a class="contact-btn" data-wa href="#contato">Chamar no WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg></a>
+<button class="contact-btn">Chamar no <i class="fa-brands fa-whatsapp"></i></button>
 </body>
 </html>
