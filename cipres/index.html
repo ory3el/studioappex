@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marcenaria Cipres | Móveis personalizados e ambientes planejados</title>
+<meta name="description" content="Marcenaria Cipres: móveis personalizados para cozinhas, banheiros, escritórios, estantes e painéis. Projetos sob medida para cada ambiente. Solicite um orçamento pelo WhatsApp.">
+<meta name="theme-color" content="#1E1D1B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Marcenaria Cipres | Móveis personalizados">
+<meta property="og:description" content="Ambientes planejados para transformar a maneira de viver. Solicite um orçamento.">
+<!-- TODO: quando o domínio existir, adicionar og:image com URL absoluta (ex.: https://seudominio.com.br/img/escritorio-painel.jpg) e <link rel="canonical"> -->
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Marcellus&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Marcenaria Cipres","description":"Móveis personalizados e ambientes planejados sob medida.","sameAs":["https://www.instagram.com/marcenariacipres/"]}</script>
+<style>
+:root{--h:84px;--graphite:#1E1D1B;--wood:#8A5A36;--wood-d:#5F3B22;--gold:#E3B24A;--r:8px;
+--paper:#F6F3EE;--sand:#E8E0D2;--ink:#2B2926;--mute:#625C53;--line:#CFC6B6;--field:#fff;--btn:#1E1D1B;--btnfg:#F6F3EE;--ic:#8A5A36;
+--serif:"Marcellus","Cormorant Garamond",Georgia,serif;--sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#171614;--sand:#201E1B;--ink:#EAE4D9;--mute:#A9A296;--line:#3C3832;--field:#242220;--btn:#E8E0D2;--btnfg:#1E1D1B;--ic:#D9A86F}}
+:root[data-theme="dark"]{--paper:#171614;--sand:#201E1B;--ink:#EAE4D9;--mute:#A9A296;--line:#3C3832;--field:#242220;--btn:#E8E0D2;--btnfg:#1E1D1B;--ic:#D9A86F}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--h) + env(safe-area-inset-top,0px) + 8px)}
+body{font:400 1.0625rem/1.65 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--graphite);z-index:60}
+img{display:block;max-width:100%;height:auto}
+ul,ol{padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
+.wrap{width:min(1180px,100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;letter-spacing:-.005em}
+h1{font-size:clamp(2.6rem,5.6vw,4.7rem)}
+h2{font-size:clamp(2rem,3.9vw,3.1rem);max-width:20ch}
+h3{font-size:1.35rem}
+section{padding:clamp(4.5rem,9vw,8rem) 0}
+.lead{color:var(--mute);max-width:54ch;margin-top:1.1rem}
+.sand{background:var(--sand)}
+.dark{background:var(--graphite);color:#EFE9DF}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.8rem 1.7rem;border:1px solid var(--btn);border-radius:var(--r);background:var(--btn);color:var(--btnfg);font:500 1rem var(--sans);text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:var(--wood);border-color:var(--wood);color:#fff;transform:translateY(-2px)}
+.btn:active{transform:none}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.line:hover{background:var(--btn);border-color:var(--btn);color:var(--btnfg)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1E1D1B}
+.btn.gold:hover{background:#F0C566;border-color:#F0C566;color:#1E1D1B}
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;height:var(--h);background:var(--graphite);color:#EFE9DF}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:100%;gap:1.5rem}
+.logo img{height:64px;width:auto}
+.nav{display:flex;align-items:center;gap:2.25rem}
+.nav ul{display:flex;gap:2rem}
+.nav ul a{display:inline-block;padding:.4rem 0;text-decoration:none;font-size:.97rem;border-bottom:1px solid transparent;transition:border-color .25s}
+.nav ul a:hover{border-color:var(--gold)}
+.nav .btn{min-height:44px;padding:.55rem 1.3rem}
+.burger{display:none;width:48px;height:48px;place-items:center;border:1px solid #ffffff33;border-radius:var(--r);background:none;color:inherit;cursor:pointer}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:currentColor;transition:transform .25s,top .25s}
+.burger span{position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+/* hero */
+.hero{padding-top:clamp(2.5rem,5vw,4.5rem);padding-bottom:clamp(5rem,8vw,7rem)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2.5rem,6vw,5.5rem);align-items:center}
+.hero .lead{font-size:1.15rem;max-width:46ch;margin-top:1.6rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.hero-media{position:relative}
+.hero-media .m1{width:100%;aspect-ratio:4/5;max-height:82vh;object-fit:cover;object-position:50% 38%;border-radius:var(--r)}
+.hero-media .m2{position:absolute;left:-2.75rem;bottom:-2.25rem;width:36%;aspect-ratio:3/4;object-fit:cover;border:6px solid var(--paper);border-radius:var(--r)}
+@media(prefers-reduced-motion:no-preference){
+.hero h1,.hero .lead,.hero .cta-row{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+.hero .lead{animation-delay:.15s}.hero .cta-row{animation-delay:.3s}
+.hero .m1{animation:reveal 1.3s cubic-bezier(.65,0,.2,1) both}
+.hero .m2{animation:rise 1s .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes reveal{from{clip-path:inset(0 0 100% 0)}}}
+/* about */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2.5rem,7vw,6rem);align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 55%;border-radius:var(--r)}
+.values{margin-top:2.2rem;display:grid;gap:1.5rem}
+.values li{padding-left:1.25rem;border-left:2px solid var(--gold)}
+.values p{color:var(--mute);margin-top:.25rem}
+/* services */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-top:3rem}
+.card{background:var(--paper);border-radius:var(--r);overflow:hidden}
+.card .im{overflow:hidden}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.035)}
+.card .tx{padding:1.4rem 1.4rem 1.75rem}
+.card p{color:var(--mute);font-size:.97rem;margin-top:.5rem}
+.more{margin-top:2rem;color:var(--mute)}
+.more a{color:var(--ink);font-weight:500;text-underline-offset:4px}
+/* portfolio */
+.pf-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.filters button{min-height:44px;padding:.5rem 1.15rem;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:500 .95rem var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.filters button:hover{border-color:var(--wood)}
+.filters button[aria-pressed="true"]{background:var(--btn);border-color:var(--btn);color:var(--btnfg)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem 1.25rem;margin-top:2.5rem}
+.tile{display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:zoom-in;font:inherit}
+.tile .im{position:relative;overflow:hidden;border-radius:var(--r)}
+.tile img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile:hover img{transform:scale(1.04)}
+.tile .im::after{content:"Ampliar";position:absolute;right:.8rem;bottom:.8rem;padding:.3rem .8rem;border-radius:999px;background:var(--paper);color:var(--ink);font-size:.85rem;opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.tile:hover .im::after,.tile:focus-visible .im::after{opacity:1;transform:none}
+.cap{display:block;margin-top:.7rem;font-size:.97rem}
+/* lightbox */
+dialog{margin:auto;padding:1rem;border:0;border-radius:var(--r);background:var(--graphite);color:#EFE9DF;max-width:min(94vw,560px)}
+dialog[open]{display:grid;gap:.8rem}
+dialog::backdrop{background:#0009}
+dialog img{max-height:78vh;width:auto;margin:auto;border-radius:4px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.bar p{flex:1;text-align:center;font-size:.95rem}
+.bar button{width:46px;height:46px;border:1px solid #ffffff44;border-radius:50%;background:none;color:inherit;font-size:1.3rem;line-height:1;cursor:pointer;transition:background .2s}
+.bar button:hover{background:#ffffff1f}
+/* differentials */
+.diff{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2.5rem,7vw,6rem)}
+.diff ul{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 2rem}
+.diff svg{width:34px;height:34px;color:var(--ic);margin-bottom:1rem}
+.diff p{color:var(--mute);margin-top:.5rem}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1.75rem;margin-top:3.5rem}
+.steps li{position:relative;padding-top:1.5rem;border-top:1px solid #ffffff33}
+.steps li::before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.steps b{display:block;margin-bottom:1rem;font:400 2.3rem/1 var(--serif);color:var(--gold)}
+.steps h3{font-size:1.2rem}
+.steps p{margin-top:.5rem;color:#BDB6AA;font-size:.96rem}
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:3rem}
+.quote{display:flex;flex-direction:column;gap:1.25rem;padding:1.9rem;border-radius:var(--r);background:var(--sand)}
+.quote .tag{align-self:start;padding:.2rem .7rem;border:1px dashed var(--mute);border-radius:999px;color:var(--mute);font-size:.82rem}
+.quote p{font-family:var(--serif);font-size:1.2rem;line-height:1.45}
+.quote small{margin-top:auto;color:var(--mute);font-size:.92rem}
+/* cta */
+.band{padding:0 0 clamp(4.5rem,9vw,8rem)}
+.cta-box{padding:clamp(2.5rem,6vw,5rem);border-radius:var(--r);background:var(--wood-d);color:#F6F3EE}
+.cta-box h2{max-width:18ch}
+.cta-box p{max-width:52ch;margin:1.2rem 0 2rem;color:#E6DACB}
+.cta-box .btn{background:#F6F3EE;border-color:#F6F3EE;color:#1E1D1B}
+.cta-box .btn:hover{background:var(--gold);border-color:var(--gold);color:#1E1D1B}
+/* contact */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2.5rem,7vw,6rem)}
+.channels{margin-top:2rem;display:grid;gap:.9rem}
+.channels a{display:inline-block;font-weight:500;text-underline-offset:4px}
+form{display:grid;gap:1.1rem;padding:clamp(1.5rem,3vw,2.25rem);border-radius:var(--r);background:var(--sand)}
+label{display:grid;gap:.4rem;font-weight:500;font-size:.95rem}
+input,select,textarea{width:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:var(--r);background:var(--field);color:var(--ink);font:400 1rem var(--sans)}
+textarea{min-height:130px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--wood)}
+#fstatus{min-height:1.5em;color:var(--mute);font-size:.95rem}
+/* footer */
+footer{padding:clamp(3rem,6vw,4.5rem) 0 2rem;background:var(--graphite);color:#CFC8BC}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2.5rem}
+.foot img{height:72px;width:auto}
+.foot ul{display:grid;gap:.5rem}
+.foot a{text-decoration:none}.foot a:hover{color:var(--gold)}
+.copy{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid #ffffff22;font-size:.9rem}
+.fab{position:fixed;right:1.25rem;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));z-index:40;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#128C4A;color:#fff;box-shadow:0 6px 18px #0004;transition:transform .25s}
+.fab:hover{transform:scale(1.07)}.fab svg{width:28px;height:28px}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr 1fr}.quotes{grid-template-columns:1fr}}
+@media(max-width:900px){
+.burger{display:grid}
+.nav{display:none;position:fixed;top:calc(var(--h) + env(safe-area-inset-top,0px));left:0;right:0;flex-direction:column;align-items:stretch;gap:1.25rem;padding:1.25rem 1.25rem 2rem;background:var(--graphite);border-top:1px solid #ffffff1f}
+.nav.open{display:flex}
+.nav ul{flex-direction:column;gap:.25rem}
+.nav ul a{display:block;padding:.8rem 0;font-size:1.1rem}
+.hero-grid,.about,.diff,.contact{grid-template-columns:1fr}
+.hero-media{margin-bottom:2rem}.hero-media .m2{left:.6rem}
+.about img{max-height:560px}
+.grid{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr;gap:0}
+.steps li{padding:0 0 1.75rem 1.5rem;border-top:0;border-left:1px solid #ffffff33}
+.steps li::before{top:.55rem;left:-4px}}
+@media(max-width:560px){.cards,.diff ul{grid-template-columns:1fr}.grid{gap:1.25rem .75rem}.cap{font-size:.9rem}.cta-row .btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Marcenaria Cipres, início"><img src="img/logo.png" width="60" height="64" alt="Marcenaria Cipres, móveis personalizados"></a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span></button>
+  <div class="nav" id="nav">
+   <nav aria-label="Principal"><ul>
+    <li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#contato">Contato</a></li>
+   </ul></nav>
+   <a class="btn gold" href="#contato">Solicitar orçamento</a>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap hero-grid">
+  <div>
+   <h1>Ambientes planejados para transformar a maneira de viver.</h1>
+   <p class="lead">Móveis sob medida que combinam funcionalidade, personalidade e atenção aos detalhes. Projetos desenvolvidos para valorizar cada ambiente.</p>
+   <div class="cta-row"><a class="btn" href="#portfolio">Conheça nossos projetos</a><a class="btn line" href="#contato">Solicite um orçamento</a></div>
+  </div>
+  <div class="hero-media">
+   <img class="m1" src="img/escritorio-painel.jpg" width="960" height="1706" alt="Escritório com painel de madeira escura, prateleiras com iluminação em LED, aparador e mesa em grafite">
+   <img class="m2" src="img/cozinha-ilha.jpg" width="960" height="1707" alt="Cozinha integrada à sala, com armários e nichos em madeira clara e ilha com bancada branca">
+  </div>
+ </div>
+</section>
+
+<section class="sand" id="sobre">
+ <div class="wrap about">
+  <img src="img/banheiro-madeira.jpg" width="960" height="1707" loading="lazy" alt="Banheiro com gabinete em madeira, bancada branca, cuba redonda e armário com espelho iluminado">
+  <div>
+   <h2>Cada projeto começa pelo ambiente e por quem vai viver nele.</h2>
+   <p class="lead">A Marcenaria Cipres desenvolve móveis personalizados pensados para cada espaço, combinando funcionalidade, personalidade e atenção aos detalhes.</p>
+   <ul class="values">
+    <li><h3>Personalização</h3><p>Nenhum ambiente é igual ao outro. Cada móvel é desenhado a partir do espaço e da rotina de quem vai usá-lo.</p></li>
+    <li><h3>Atenção aos detalhes</h3><p>Encaixes, acabamentos e iluminação recebem o mesmo cuidado que a estrutura.</p></li>
+    <li><h3>Qualidade de execução</h3><p>O resultado final acompanha o que foi planejado, atendendo às necessidades de cada cliente.</p></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="servicos">
+ <div class="wrap">
+  <h2>O que projetamos</h2>
+  <p class="lead">Ambientes residenciais e corporativos, sempre sob medida.</p>
+  <ul class="cards">
+   <li class="card"><div class="im"><img src="img/cozinha-forno.jpg" width="960" height="1707" loading="lazy" alt="Cozinha com armários e nichos em madeira clara e bancada com cooktop"></div><div class="tx"><h3>Cozinhas</h3><p>Armários, bancadas e nichos organizados para a rotina de quem cozinha e recebe.</p></div></li>
+   <li class="card"><div class="im"><img src="img/banheiro-armario.jpg" width="960" height="1707" loading="lazy" alt="Banheiro com armário alto de portas claras e nichos internos"></div><div class="tx"><h3>Banheiros</h3><p>Gabinetes e armários com espelho que aproveitam cada centímetro do espaço.</p></div></li>
+   <li class="card"><div class="im"><img src="img/sala-reuniao.jpg" width="960" height="1707" loading="lazy" alt="Sala de reunião com mesa cinza, cadeiras pretas e parede azul"></div><div class="tx"><h3>Escritórios e salas de reunião</h3><p>Mesas, aparadores e painéis para ambientes corporativos.</p></div></li>
+   <li class="card"><div class="im"><img src="img/cozinha-ilha.jpg" width="960" height="1707" loading="lazy" style="object-position:75% 60%" alt="Estante com nichos em madeira clara ao lado de armários planejados"></div><div class="tx"><h3>Estantes e painéis</h3><p>Nichos, prateleiras e painéis de madeira que organizam e valorizam o ambiente.</p></div></li>
+  </ul>
+  <p class="more">Procura outro tipo de ambiente? <a href="https://wa.me/" data-wa="Olá! Vim pelo site da Marcenaria Cipres e gostaria de conversar sobre um projeto.">Conte o que precisa pelo WhatsApp.</a></p>
+ </div>
+</section>
+
+<section class="sand" id="portfolio">
+ <div class="wrap">
+  <div class="pf-head">
+   <div><h2>Projetos realizados</h2><p class="lead">Alguns ambientes desenvolvidos pela Cipres.</p></div>
+   <div class="filters" role="group" aria-label="Filtrar projetos por categoria">
+    <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+    <button type="button" data-f="cozinhas" aria-pressed="false">Cozinhas</button>
+    <button type="button" data-f="banheiros" aria-pressed="false">Banheiros</button>
+    <button type="button" data-f="corporativo" aria-pressed="false">Corporativo</button>
+   </div>
+  </div>
+  <!-- Para adicionar um projeto: copie um <li>, troque a imagem em img/, o texto alternativo, a legenda e data-cat. -->
+  <ul class="grid" id="grid">
+   <li data-cat="cozinhas"><button class="tile" type="button"><span class="im"><img src="img/cozinha-ilha.jpg" width="960" height="1707" loading="lazy" alt="Cozinha integrada à sala, com armários e nichos em madeira clara, ilha com bancada branca e piso de cerâmica"></span><span class="cap">Cozinha integrada à sala</span></button></li>
+   <li data-cat="corporativo"><button class="tile" type="button"><span class="im"><img src="img/escritorio-painel.jpg" width="960" height="1706" loading="lazy" alt="Escritório com painel de madeira escura e prateleiras iluminadas em LED"></span><span class="cap">Escritório com painel e prateleiras iluminadas</span></button></li>
+   <li data-cat="banheiros"><button class="tile" type="button"><span class="im"><img src="img/banheiro-madeira.jpg" width="960" height="1707" loading="lazy" alt="Banheiro com gabinete em madeira, cuba redonda e armário com espelho iluminado"></span><span class="cap">Banheiro com gabinete em madeira</span></button></li>
+   <li data-cat="cozinhas"><button class="tile" type="button"><span class="im"><img src="img/cozinha-forno.jpg" width="960" height="1707" loading="lazy" alt="Cozinha com armários em madeira clara, forno embutido, bancada e piso de cerâmica terracota"></span><span class="cap">Cozinha com bancada e nichos</span></button></li>
+   <li data-cat="corporativo"><button class="tile" type="button"><span class="im"><img src="img/sala-reuniao.jpg" width="960" height="1707" loading="lazy" alt="Sala de reunião com mesa cinza, cadeiras pretas, parede azul e painel de TV"></span><span class="cap">Sala de reunião</span></button></li>
+   <li data-cat="banheiros"><button class="tile" type="button"><span class="im"><img src="img/banheiro-armario.jpg" width="960" height="1707" loading="lazy" alt="Banheiro com armário alto de portas claras aberto, mostrando nichos internos"></span><span class="cap">Banheiro com armário alto</span></button></li>
+  </ul>
+ </div>
+</section>
+
+<section id="diferenciais">
+ <div class="wrap diff">
+  <div><h2>Por que escolher a Cipres</h2><p class="lead">O que orienta o trabalho em cada ambiente.</p></div>
+  <ul>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2m1-5 2 2m1-5 2 2"/></svg><h3>Projetos personalizados</h3><p>Cada móvel nasce das medidas, do uso e do gosto de quem vai viver com ele.</p></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><h3>Aproveitamento inteligente dos espaços</h3><p>Nichos, armários e painéis desenhados para ocupar bem cada centímetro.</p></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg><h3>Atenção aos acabamentos</h3><p>Materiais, encontros e ferragens escolhidos com critério.</p></li>
+   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><h3>Atendimento próximo</h3><p>Conversa direta para entender o que você precisa antes de projetar.</p></li>
+  </ul>
+ </div>
+</section>
+
+<section class="dark" id="processo">
+ <div class="wrap">
+  <h2>Como funciona um projeto</h2>
+  <ol class="steps">
+   <li><b>01</b><h3>Primeiro contato</h3><p>Você conta sua ideia pelo WhatsApp ou pelo formulário.</p></li>
+   <li><b>02</b><h3>Entendimento das necessidades</h3><p>Conversamos sobre o espaço, a rotina e o que você espera do ambiente.</p></li>
+   <li><b>03</b><h3>Planejamento do projeto</h3><p>Medidas, materiais e detalhes são definidos em projeto.</p></li>
+   <li><b>04</b><h3>Desenvolvimento e produção</h3><p>As peças são produzidas conforme o projeto aprovado.</p></li>
+   <li><b>05</b><h3>Instalação e entrega</h3><p>Os móveis são instalados no ambiente e entregues.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section id="depoimentos">
+ <div class="wrap">
+  <h2>O que dizem os clientes</h2>
+  <p class="lead">Conteúdo demonstrativo, a ser substituído por depoimentos reais.</p>
+  <div class="quotes">
+   <figure class="quote"><span class="tag">Exemplo demonstrativo</span><p>Aqui entrará o depoimento de um cliente sobre o projeto realizado.</p><small>Nome do cliente, tipo de projeto</small></figure>
+   <figure class="quote"><span class="tag">Exemplo demonstrativo</span><p>Aqui entrará o depoimento de um cliente sobre o atendimento.</p><small>Nome do cliente, tipo de projeto</small></figure>
+   <figure class="quote"><span class="tag">Exemplo demonstrativo</span><p>Aqui entrará o depoimento de um cliente sobre o resultado final.</p><small>Nome do cliente, tipo de projeto</small></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="orcamento">
+ <div class="wrap"><div class="cta-box">
+  <h2>Seu próximo ambiente começa com um bom projeto.</h2>
+  <p>Conte-nos o que você imagina e descubra como podemos transformar sua ideia em um ambiente funcional e personalizado.</p>
+  <a class="btn" href="https://wa.me/" data-wa="Olá! Vim pelo site da Marcenaria Cipres e gostaria de solicitar um orçamento.">Solicitar orçamento pelo WhatsApp</a>
+ </div></div>
+</section>
+
+<section class="sand" id="contato">
+ <div class="wrap contact">
+  <div>
+   <h2>Conte o que você imagina</h2>
+   <p class="lead">Preencha os dados ao lado e abriremos o WhatsApp com sua mensagem pronta para enviar.</p>
+   <div class="channels">
+    <a href="https://wa.me/" data-wa="Olá! Vim pelo site da Marcenaria Cipres e gostaria de conversar sobre um projeto.">Falar pelo WhatsApp</a>
+    <a href="https://www.instagram.com/marcenariacipres/" target="_blank" rel="noopener">Instagram @marcenariacipres</a>
+    <!-- Endereço e área de atendimento: adicionar aqui somente depois de confirmados. -->
+   </div>
+  </div>
+  <form id="quote" novalidate>
+   <label>Nome<input name="nome" autocomplete="name" required></label>
+   <label>Telefone<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(00) 00000-0000" required></label>
+   <label>Tipo de projeto<select name="tipo" required><option value="">Selecione</option><option>Cozinha</option><option>Banheiro</option><option>Escritório ou sala de reunião</option><option>Estante ou painel</option><option>Outro ambiente</option></select></label>
+   <label>Descreva o que você precisa<textarea name="desc" required></textarea></label>
+   <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+   <p id="fstatus" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div><img src="img/logo.png" width="67" height="72" loading="lazy" alt="Marcenaria Cipres"></div>
+   <nav aria-label="Rodapé"><ul><li><a href="#inicio">Início</a></li><li><a href="#sobre">Sobre nós</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#portfolio">Portfólio</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+   <ul><li><a href="https://wa.me/" data-wa="Olá! Vim pelo site da Marcenaria Cipres.">WhatsApp</a></li><li><a href="https://www.instagram.com/marcenariacipres/" target="_blank" rel="noopener">Instagram</a></li></ul>
+  </div>
+  <p class="copy">© <span id="y">2026</span> Marcenaria Cipres. Todos os direitos reservados.</p>
+ </div>
+</footer>
+
+<a class="fab" href="https://wa.me/" data-wa="Olá! Vim pelo site da Marcenaria Cipres e gostaria de solicitar um orçamento." aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></a>
+
+<dialog id="lb" aria-label="Foto ampliada">
+ <img alt="">
+ <div class="bar"><button class="pv" type="button" aria-label="Foto anterior">‹</button><p></p><button class="nx" type="button" aria-label="Próxima foto">›</button><button class="x" type="button" aria-label="Fechar">✕</button></div>
+</dialog>
+
+<script>
+// PLACEHOLDER: preencher com o número oficial (só dígitos, com DDI e DDD). Ex.: "5543999999999".
+// Enquanto estiver vazio, o WhatsApp abre com a mensagem pronta e pede para escolher o contato.
+const WHATSAPP_NUMBER = "";
+const wa = t => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = wa(a.dataset.wa); a.target = "_blank"; a.rel = "noopener"; });
+document.getElementById("y").textContent = new Date().getFullYear();
+
+const nav = document.getElementById("nav"), bb = document.getElementById("burger");
+const setMenu = o => { nav.classList.toggle("open", o); bb.setAttribute("aria-expanded", o); bb.setAttribute("aria-label", o ? "Fechar menu" : "Abrir menu"); };
+bb.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+nav.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+const items = [...document.querySelectorAll("#grid li")], fb = document.querySelectorAll(".filters button");
+fb.forEach(b => b.addEventListener("click", () => {
+  fb.forEach(x => x.setAttribute("aria-pressed", x === b));
+  items.forEach(li => li.hidden = b.dataset.f !== "todos" && li.dataset.cat !== b.dataset.f);
+}));
+
+const lb = document.getElementById("lb"), lbImg = lb.querySelector("img"), lbCap = lb.querySelector("p");
+let cur = 0;
+const visible = () => items.filter(li => !li.hidden);
+const show = i => {
+  const v = visible(); cur = (i + v.length) % v.length;
+  const im = v[cur].querySelector("img");
+  lbImg.src = im.currentSrc || im.src; lbImg.alt = im.alt; lbCap.textContent = v[cur].querySelector(".cap").textContent;
+};
+items.forEach(li => li.querySelector(".tile").addEventListener("click", () => { show(visible().indexOf(li)); lb.showModal(); }));
+lb.querySelector(".x").addEventListener("click", () => lb.close());
+lb.querySelector(".pv").addEventListener("click", () => show(cur - 1));
+lb.querySelector(".nx").addEventListener("click", () => show(cur + 1));
+lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") show(cur - 1); if (e.key === "ArrowRight") show(cur + 1); });
+
+const form = document.getElementById("quote"), st = document.getElementById("fstatus");
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  if (!form.checkValidity()) { form.reportValidity(); st.textContent = "Preencha todos os campos para continuar."; return; }
+  const d = new FormData(form);
+  const msg = `Olá! Vim pelo site da Marcenaria Cipres e gostaria de solicitar um orçamento.\n\nNome: ${d.get("nome")}\nTelefone: ${d.get("tel")}\nTipo de projeto: ${d.get("tipo")}\n\n${d.get("desc")}`;
+  window.open(wa(msg), "_blank", "noopener");
+  st.textContent = WHATSAPP_NUMBER ? "Abrimos o WhatsApp com sua mensagem pronta. É só enviar." : "Abrimos o WhatsApp com sua mensagem pronta. Número da empresa ainda não configurado: escolha o contato ao enviar.";
+});
+</script>
+</body>
+</html>
