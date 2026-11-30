@@ -24,7 +24,7 @@ body.nobodyscroll { overflow: hidden; }
 /* ===== 2. Base ===== */
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{font:400 1.0625rem/1.65 var(--body);color:var(--ink);background: var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{font:400 1.0625rem/1.65 var(--body);color:var(--ink);background: var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip;max-width: 100%;}
 h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
 p,dd,li{text-wrap:pretty}
 h2{font-size:clamp(1.9rem,4.2vw,3rem);font-weight:700;max-width:20ch;margin-bottom:clamp(2rem,4vw,3rem)}
@@ -328,7 +328,7 @@ a{text-underline-offset:.2em}
   .dlist li{grid-template-columns:1fr;gap:.2rem}
   .foot-in,.strip{display: grid;grid-template-columns:1fr}
   .foot-in .footer-info {margin: 0;}
-  .foot-in nav {margin: 0;max-height: 500px;}
+  .foot-in nav {margin: 0;max-height: 500px;max-width: 500px;}
   .phone{right:-.25rem}
 }
 @media (prefers-reduced-motion:reduce){
