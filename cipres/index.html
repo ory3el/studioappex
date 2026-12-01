@@ -714,6 +714,246 @@
       .service-body p { font-size: .67rem; }
     }
 
+
+
+    /* Localização — mapa vetorial inline, sem dependência de imagens ou mapas externos */
+    .location-section {
+      overflow: hidden;
+      position: relative;
+      background: #202c26;
+      color: #fffefa;
+    }
+    .location-section::before {
+      position: absolute;
+      top: -210px;
+      right: -180px;
+      width: 620px;
+      height: 620px;
+      border: 1px solid #ffffff12;
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+    .location-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(360px, 1.12fr);
+      align-items: center;
+      gap: clamp(42px, 7vw, 100px);
+    }
+    .location-copy { max-width: 560px; }
+    .location-section .eyebrow { color: var(--gold); }
+    .location-copy h2 { max-width: 13ch; margin-bottom: 18px; }
+    .location-copy > p:not(.eyebrow) { max-width: 54ch; color: #c7d0c8; font-size: .93rem; }
+    .location-address {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin: 30px 0 25px;
+      padding: 19px 20px;
+      border: 1px solid #ffffff20;
+      border-radius: 15px;
+      background: #ffffff08;
+    }
+    .location-address-icon {
+      display: grid;
+      width: 44px;
+      height: 44px;
+      flex: 0 0 auto;
+      place-items: center;
+      border-radius: 12px;
+      background: #d8b77b1c;
+      color: #e3c58f;
+    }
+    .location-address-icon svg { width: 21px; height: 21px; }
+    .location-address-label {
+      display: block;
+      margin: 0 0 5px;
+      color: #d8b77b;
+      font-size: .66rem;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .location-address address {
+      color: #fffefa;
+      font-size: .9rem;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.75;
+    }
+    .location-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+    .location-actions .btn { min-height: 49px; }
+    .location-note { margin: 18px 0 0; color: #aeb9b0 !important; font-size: .75rem !important; line-height: 1.7; }
+    .location-map-card {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(18px, 3vw, 28px);
+      border: 1px solid #ffffff20;
+      border-radius: 24px;
+      background: linear-gradient(145deg, #314238, #26372e 68%, #223128);
+      box-shadow: 0 24px 65px #0b17102e;
+    }
+    .location-map-card::after {
+      position: absolute;
+      right: -90px;
+      bottom: -115px;
+      width: 280px;
+      height: 280px;
+      border: 1px solid #ffffff0c;
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+    .map-card-heading, .map-card-footer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .map-card-heading strong {
+      color: #fffefa;
+      font-size: .95rem;
+      font-weight: 600;
+      letter-spacing: -.02em;
+    }
+    .map-card-heading span {
+      color: #c2cfc5;
+      font-size: .7rem;
+      letter-spacing: .04em;
+    }
+    .brazil-map-stage {
+      position: relative;
+      width: 100%;
+      max-width: 490px;
+      margin: 7px auto 2px;
+      aspect-ratio: 1 / 1;
+      isolation: isolate;
+    }
+    .brazil-map-stage svg { display: block; width: 100%; height: 100%; overflow: visible; }
+    .brazil-map-stage .map-grid-line {
+      fill: none;
+      stroke: #ffffff0d;
+      stroke-width: 1;
+      stroke-dasharray: 3 7;
+    }
+    .brazil-map-stage .brazil-shape {
+      fill: url(#brazilLandGradient);
+      stroke: #e0d2b5;
+      stroke-width: 2.1;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 13px 16px #101c1540);
+    }
+    .brazil-map-stage .map-label {
+      fill: #52665a;
+      font-family: Poppins, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      opacity: .7;
+    }
+    .brazil-map-stage .map-water-label {
+      fill: #b9c8bc;
+      font-family: Poppins, Arial, sans-serif;
+      font-size: 8px;
+      font-weight: 500;
+      letter-spacing: 2px;
+      opacity: .55;
+    }
+    .map-pin {
+      position: absolute;
+      z-index: 3;
+      top: 79.2%;
+      left: 69%;
+      transform: translate(-50%, -50%);
+    }
+    .map-marker {
+      position: relative;
+      display: grid;
+      width: 23px;
+      height: 23px;
+      place-items: center;
+      padding: 0;
+      border: 3px solid #fffefa;
+      border-radius: 50%;
+      background: #c47a42;
+      box-shadow: 0 0 0 7px #d9a16b30, 0 4px 14px #07110b66;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .map-marker::after {
+      position: absolute;
+      inset: -9px;
+      border: 1px solid #e8bd8a8c;
+      border-radius: 50%;
+      content: "";
+      animation: location-pulse 2.5s ease-out infinite;
+    }
+    .map-marker:hover, .map-marker[aria-expanded="true"] { transform: scale(1.12); box-shadow: 0 0 0 9px #d9a16b30, 0 4px 16px #07110b70; }
+    .map-tooltip {
+      position: absolute;
+      bottom: calc(100% + 16px);
+      left: 50%;
+      width: 205px;
+      padding: 12px 14px;
+      border: 1px solid #e8e2d6;
+      border-radius: 12px;
+      background: #fffefa;
+      color: #26342b;
+      box-shadow: 0 12px 30px #07110b45;
+      opacity: 1;
+      transform: translateX(-50%);
+    }
+    .map-tooltip::after {
+      position: absolute;
+      bottom: -7px;
+      left: calc(50% - 7px);
+      width: 12px;
+      height: 12px;
+      border-right: 1px solid #e8e2d6;
+      border-bottom: 1px solid #e8e2d6;
+      background: #fffefa;
+      content: "";
+      transform: rotate(45deg);
+    }
+    .map-tooltip strong { display: block; margin-bottom: 3px; font-size: .79rem; font-weight: 700; }
+    .map-tooltip span { display: block; color: #6b746c; font-size: .68rem; line-height: 1.55; }
+    .map-card-footer {
+      justify-content: flex-start;
+      padding-top: 17px;
+      border-top: 1px solid #ffffff1c;
+      color: #dbe4dc;
+      font-size: .76rem;
+    }
+    .map-card-footer .footer-pin-dot { width: 8px; height: 8px; border-radius: 50%; background: #d99a62; box-shadow: 0 0 0 4px #d99a622c; }
+    .map-card-footer small { margin-left: auto; color: #aebdb1; font-size: .66rem; }
+    @keyframes location-pulse {
+      0% { opacity: .8; transform: scale(.72); }
+      75%, 100% { opacity: 0; transform: scale(1.8); }
+    }
+    @media (max-width: 900px) {
+      .location-grid { grid-template-columns: 1fr; gap: 38px; }
+      .location-copy { max-width: 680px; }
+      .location-copy h2 { max-width: 16ch; }
+      .location-map-card { width: min(100%, 590px); margin-inline: auto; }
+    }
+    @media (max-width: 650px) {
+      .location-address { margin: 24px 0 20px; padding: 16px; }
+      .location-address address { font-size: .8rem; }
+      .location-actions .btn { width: 100%; }
+      .location-map-card { padding: 16px 14px; border-radius: 18px; }
+      .map-card-heading strong { font-size: .8rem; }
+      .map-card-heading span { font-size: .6rem; }
+      .map-tooltip { width: 178px; padding: 10px 11px; }
+      .map-card-footer { font-size: .69rem; }
+      .map-card-footer small { font-size: .59rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .map-marker::after { animation: none; }
+    }
+
   </style>
 </head>
 <body>
@@ -731,6 +971,7 @@
           <li><a href="#sobre">A Cipres</a></li>
           <li><a href="#servicos">Soluções</a></li>
           <li><a href="#portfolio">Galeria</a></li>
+          <li><a href="#localizacao">Localização</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
         <a class="btn btn--gold header-cta" href="#contato">Solicitar orçamento <span aria-hidden="true">↗</span></a>
@@ -909,6 +1150,69 @@
       </div>
     </section>
 
+
+    <section class="section location-section" id="localizacao" aria-labelledby="location-title">
+      <div class="wrap location-grid">
+        <div class="location-copy">
+          <p class="eyebrow">Nossa localização</p>
+          <h2 id="location-title">Em Joinville, Santa Catarina.</h2>
+          <p>A Marcenaria Cipres Móveis Personalizados está cadastrada no bairro Petrópolis, em Joinville. Consulte o endereço e confirme previamente as condições de atendimento antes de se deslocar.</p>
+
+          <div class="location-address">
+            <span class="location-address-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <div>
+              <span class="location-address-label">Endereço cadastrado</span>
+              <address>Rua dos Jornalistas, 144 — Petrópolis<br>Joinville — SC, 89208-765</address>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a class="btn btn--gold" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+dos+Jornalistas%2C+144%2C+Petr%C3%B3polis%2C+Joinville%2C+SC%2C+89208-765" target="_blank" rel="noopener noreferrer">
+              Abrir no Google Maps <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="location-note">O endereço foi identificado em cadastros comerciais públicos. Confirme com a empresa se há atendimento presencial no local.</p>
+        </div>
+
+        <div class="location-map-card">
+          <div class="map-card-heading">
+            <strong>Localização no Brasil</strong>
+            <span>Santa Catarina · Região Sul</span>
+          </div>
+          <div class="brazil-map-stage" id="brazilMapStage">
+            <svg viewBox="0 0 420 430" role="img" aria-labelledby="brazilMapTitle brazilMapDesc" xmlns="http://www.w3.org/2000/svg">
+              <title id="brazilMapTitle">Mapa ilustrativo do Brasil</title>
+              <desc id="brazilMapDesc">Contorno do Brasil com um marcador na região sul, indicando aproximadamente Joinville, no estado de Santa Catarina.</desc>
+              <defs>
+                <linearGradient id="brazilLandGradient" x1="0" x2="1" y1="0" y2="1">
+                  <stop offset="0" stop-color="#e4d7bd"/>
+                  <stop offset="1" stop-color="#b9c9b9"/>
+                </linearGradient>
+              </defs>
+              <path class="map-grid-line" d="M20 108H400 M16 215H404 M20 322H400 M105 12V418 M210 8V422 M315 12V418"/>
+              <path class="brazil-shape" d="M48 122 L58 99 77 84 97 78 111 60 136 47 151 27 178 18 199 24 217 15 242 28 263 34 281 22 299 33 316 56 341 72 355 96 374 113 365 136 378 157 366 180 377 201 365 222 349 238 356 257 340 273 330 295 311 313 300 338 279 351 263 373 242 383 225 404 207 398 190 379 175 370 156 356 142 336 128 324 108 317 92 297 75 282 64 260 51 242 44 219 31 201 33 181 24 162 36 144Z"/>
+              <text class="map-label" x="164" y="206">BRASIL</text>
+              <text class="map-water-label" x="293" y="304" transform="rotate(68 293 304)">OCEANO ATLÂNTICO</text>
+            </svg>
+            <div class="map-pin">
+              <button class="map-marker" id="locationMarker" type="button" aria-label="Mostrar localização de Joinville, Santa Catarina" aria-expanded="false" aria-controls="locationTooltip"></button>
+              <div class="map-tooltip" id="locationTooltip" role="status" hidden>
+                <strong>Joinville · Santa Catarina</strong>
+                <span>Rua dos Jornalistas, 144 — bairro Petrópolis.</span>
+              </div>
+            </div>
+          </div>
+          <div class="map-card-footer">
+            <span class="footer-pin-dot" aria-hidden="true"></span>
+            <span>Joinville, Santa Catarina</span>
+            <small>Marcador aproximado</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section--sand" id="contato" aria-labelledby="contact-title">
       <div class="wrap contact-grid">
         <div class="contact-copy">
@@ -942,7 +1246,7 @@
     <div class="wrap">
       <div class="footer-main">
         <div class="footer-brand"><img src="img/logo.png" width="260" height="279" alt="Marcenaria Cipres"><p>Móveis sob medida e soluções de marcenaria para diferentes ambientes.</p></div>
-        <div><p class="footer-title">Navegação</p><ul class="footer-links"><li><a href="#inicio">Início</a></li><li><a href="#sobre">A Cipres</a></li><li><a href="#servicos">Soluções</a></li><li><a href="#portfolio">Galeria</a></li><li><a href="#contato">Contato</a></li></ul></div>
+        <div><p class="footer-title">Navegação</p><ul class="footer-links"><li><a href="#inicio">Início</a></li><li><a href="#sobre">A Cipres</a></li><li><a href="#servicos">Soluções</a></li><li><a href="#portfolio">Galeria</a></li><li><a href="#localizacao">Localização</a></li><li><a href="#contato">Contato</a></li></ul></div>
         <div><p class="footer-title">Canais oficiais</p><ul class="footer-links"><li id="footerWhatsapp" hidden><a href="#contato" data-whatsapp>WhatsApp</a></li><li id="footerInstagram" hidden><a href="#contato" id="footerInstagramLink" target="_blank" rel="noopener noreferrer">Instagram</a></li><li id="footerContactPending">Canais a confirmar</li></ul></div>
       </div>
       <div class="footer-bottom"><span>© <span id="currentYear">2026</span> Marcenaria Cipres. Todos os direitos reservados.</span><span>Prévia conceitual para apresentação e validação pela empresa.</span></div>
@@ -1045,6 +1349,26 @@
         const robots = $('meta[name="robots"]');
         if (robots) robots.remove();
       }
+    }
+
+    // Marcador interativo do mapa vetorial da localização.
+    const locationMarker = $("#locationMarker");
+    const locationTooltip = $("#locationTooltip");
+    const brazilMapStage = $("#brazilMapStage");
+    if (locationMarker && locationTooltip && brazilMapStage) {
+      const setLocationTooltip = (open) => {
+        locationMarker.setAttribute("aria-expanded", String(open));
+        locationTooltip.hidden = !open;
+      };
+      locationMarker.addEventListener("click", () => {
+        setLocationTooltip(locationMarker.getAttribute("aria-expanded") !== "true");
+      });
+      document.addEventListener("click", (event) => {
+        if (!brazilMapStage.contains(event.target)) setLocationTooltip(false);
+      });
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") setLocationTooltip(false);
+      });
     }
 
     // Ano atualizado automaticamente.
