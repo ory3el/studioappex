@@ -82,7 +82,7 @@
     .site-header { position: sticky; top: 0; z-index: 100; min-height: var(--header-h); background: var(--dark); color: var(--white); box-shadow: 0 5px 20px #00000012; }
     .header-inner { display: flex; min-height: var(--header-h); align-items: center; justify-content: space-between; gap: 28px; }
     .brand {display: inline-flex;width: 160px;align-items: center;flex: 0 0 auto;}
-    .brand img {width: 100%;max-height: 64px;object-fit: contain;object-position: left center;filter: brightness(0);}
+    .brand img {width: 100%;max-height: 64px;object-fit: contain;object-position: left center;filter: brightness(0.5);}
     .primary-nav { display: flex; align-items: center; gap: 34px; }
     .primary-nav ul {display: flex;background: rgba(255,255,255,0.7);align-items: center;border-radius: 150px;gap: clamp(17px, 2.4vw, 32px);margin: 0;padding: 6px 15px;list-style: none;}
     .primary-nav a:not(.btn) {padding: 10px 0;color: #e7e0d5;font-size: .9rem;text-decoration: none;transition: color 0.2s ease, background 0.2s ease;}
