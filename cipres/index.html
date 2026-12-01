@@ -61,6 +61,14 @@
       -moz-osx-font-smoothing: grayscale;
     }
 
+    .noscroll { overflow: hidden; scrollbar-gutter: stable; }
+    body.nobodyscroll { overflow: hidden; }
+    .hidden { display: none !important; }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--paper); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+    
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 18px); }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.7 var(--sans); }
