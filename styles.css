@@ -65,7 +65,7 @@ section{padding:clamp(4rem,8vw,6.5rem) 0;background: var(--paper);}
 .site-header.scrolled{border-color: rgba(255,255,255,0.2);background: transparent;border-radius: 0 0 26px 26px;box-shadow:0 8px 24px -18px rgba(20,23,43,.35);backdrop-filter: blur(5px);}
 .site-header.scrolled .logo{background: rgba(255,255,255,0.75);box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
 
-.bar{position: fixed;justify-content: center;background: rgba(255,255,255,0.75);border-radius: 150px;max-width: 500px;display:flex;align-items:center;gap:1.25rem;height: 47px;min-width: 500px;/* overflow-x: auto; */scrollbar-width: none;-ms-overflow-style: none;box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
+.bar{position: fixed;justify-content: center;background: rgba(255,255,255,0.75);border-radius: 150px;/* max-width: 500px; */display:flex;align-items:center;gap:1.25rem;height: 47px;min-width: 500px;/* overflow-x: auto; */scrollbar-width: none;-ms-overflow-style: none;box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
 .logo{position: fixed;left: 10px;overflow: hidden;display: flex;align-items:center;gap:.6rem;text-decoration:none;font:700 1.15rem var(--display);letter-spacing:-.02em;/* margin-right:auto; */border-radius: 150px;justify-content: center;height: 47px;width: 200px;transition: box-shadow 0.5s, background 0.5s;}
 .logo img{height: 80px;filter: invert(1);}
 
