@@ -316,7 +316,7 @@ a{text-underline-offset:.2em}
 }
 @media (max-width: 780px){
   .burger{display:block;}
-  .bar{gap:.5rem;justify-content: right;margin: 0;margin-left: 100%;margin-right: 280px;overflow: inherit;}
+  .bar{gap:.5rem;justify-content: right;margin: 0;margin-left: 100%;margin-right: 280px;overflow: inherit;min-width: 0;}
   .logo{position: fixed;}
   .nav{margin: 4%;display: flex;opacity: 0;pointer-events: none;position: fixed;margin-top: 20px;top:4.25rem;left:0;right:0;flex-direction:column;gap:0;background: #fff;padding: 15px 30px;border-radius: 30px;border-bottom:1px solid var(--line);box-shadow: 0 5px 10px rgb(0 0 0 / 10%);transition: opacity 0.4s;}
   .btn.btn-sm{order: 2}
