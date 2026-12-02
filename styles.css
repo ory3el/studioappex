@@ -38,7 +38,7 @@ section{padding:clamp(4rem,8vw,6.5rem) 0;background: var(--paper);}
 .skip{position:absolute;left:-999px;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
 .skip:focus{left:1rem;top:1rem}
 .note{margin:calc(1rem - clamp(2rem,4vw,3rem)) 0 clamp(2rem,4vw,3rem);color:var(--muted);max-width:62ch}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:start;}
 .chip{margin-bottom: auto;display:inline-block;font-size:.8rem;font-weight:600;border:1.5px dashed var(--blue);color:var(--blue);padding:.1rem .65rem;border-radius:99px}
 .cat{margin-bottom: 20px;color:var(--muted);font-size:.95rem}
 /* ===== 3. Botões ===== */
@@ -65,7 +65,7 @@ section{padding:clamp(4rem,8vw,6.5rem) 0;background: var(--paper);}
 .site-header.scrolled{border-color: rgba(255,255,255,0.2);background: transparent;border-radius: 0 0 26px 26px;box-shadow:0 8px 24px -18px rgba(20,23,43,.35);backdrop-filter: blur(5px);}
 .site-header.scrolled .logo{background: rgba(255,255,255,0.75);box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
 
-.bar{position: fixed;justify-content: center;background: rgba(255,255,255,0.75);border-radius: 150px;max-width: 500px;display:flex;align-items:center;gap:1.25rem;height: 47px;overflow-x: auto;scrollbar-width: none;-ms-overflow-style: none;box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
+.bar{position: fixed;justify-content: center;background: rgba(255,255,255,0.75);border-radius: 150px;max-width: 500px;display:flex;align-items:center;gap:1.25rem;height: 47px;min-width: 500px;/* overflow-x: auto; */scrollbar-width: none;-ms-overflow-style: none;box-shadow: 0 5px 10px rgb(0 0 0 / 10%);}
 .logo{position: fixed;left: 10px;overflow: hidden;display: flex;align-items:center;gap:.6rem;text-decoration:none;font:700 1.15rem var(--display);letter-spacing:-.02em;/* margin-right:auto; */border-radius: 150px;justify-content: center;height: 47px;width: 200px;transition: box-shadow 0.5s, background 0.5s;}
 .logo img{height: 80px;filter: invert(1);}
 
@@ -207,7 +207,7 @@ dd{color:var(--muted)}
 .pn{margin-top: -5px;margin-left: 10px;margin-bottom: 15px;padding: 0 10px 5px;border-left: 1px solid rgba(25,100,255,0.5);color: var(--muted);max-width:56ch}
 .acc{}
 /* ===== 14. Contato ===== */
-.contact{height: 700px;border-radius: 30px;background:var(--blue);margin-top: -30px;margin-bottom: 30px;color:#fff;}
+.contact{min-height: 700px;border-radius: 30px;background:var(--blue);margin-top: -30px;margin-bottom: 30px;color:#fff;}
 .contact h2{font-size:clamp(2.1rem,5vw,3.6rem);max-width:14ch}
 .c-copy p{margin:1.5rem 0 2rem;max-width:44ch;font-size:1.1rem;color:#E6E9FF}
 .cinfo{margin-top:2rem;display:grid;gap:.3rem;color:#E6E9FF}
