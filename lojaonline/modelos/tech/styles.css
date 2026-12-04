@@ -77,7 +77,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:12px 12px 12px 4px;background:var(--pri);color:var(--pri-ink);font-style:normal;font-size:1.2rem;margin-right: 7px;text-transform: math-auto;}
 .logo b{font-weight:500;color:var(--mut)}
 .nv{display:flex;gap:2px}.nv a,.nb{padding:8px 13px;border-radius:99px;font-weight:500;font-size:.95rem;color:var(--mut);transition:.2s}.nv a:hover,.nb:hover{background:var(--s2);color:var(--ink)}
-.nb,.nv .th,.mb{display:none}
+.nb,.mb{display:none}.nv .th{display:flex;flex-shrink:0;margin:0 0 0 8px}
 .sr{position:relative;display:flex;align-items:center;gap:8px;background: var(--white);/* border: 1px solid var(--border); */box-shadow: 0 0 10px var(--sh2);border-radius:99px;padding:0 16px;transition:.2s;width: 100%;max-height: 38px;}
 .sr:focus-within{border-color:var(--pri);background:var(--s1);box-shadow:0 0 0 4px color-mix(in srgb,var(--pri) 18%,transparent)}
 .sr input{flex:1;min-width:0;height:44px;background:none;border:0;outline:0;color:var(--ink);font:inherit}
@@ -141,5 +141,5 @@ footer h3{font:700 .95rem var(--h);margin-bottom:10px}footer li{list-style:none;
 .js .rv{opacity:0}.js .rv.in{opacity:1;animation:rv .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i,0)*50ms)}@keyframes rv{from{opacity:0;transform:translateY(14px)}}
 @media(max-width:900px){.hr{grid-template-columns:auto 1fr auto;grid-template-areas:"mb lg ac" "sr sr sr";gap:10px 8px}.mb{display:grid;grid-area:mb}.logo{grid-area:lg}.ac{grid-area:ac}.sr{grid-area:sr}
 .nv{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--s1);border-bottom:1px solid var(--line);padding:10px 20px 16px}.nv.on{display:flex}.nb{display:block;text-align:left}.hg,.nl{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}.stage{max-width:520px}}
-@media(max-width:560px){.logo b,.ac .th,.ac [data-d=acc]{display:none}.nv .th{display:flex;align-self:flex-start;margin:8px 0 0}.grid{grid-template-columns:1fr 1fr;gap:10px}.bd{padding:12px}.bd h3{font-size:1rem}.top span{display:none}.nl form{flex-direction:column}.nl .btn{height:50px}.fg{grid-template-columns:1fr}}
+@media(max-width:560px){.logo b,.ac [data-d=acc]{display:none}.nv .th{align-self:flex-start;margin:8px 0 0}.grid{grid-template-columns:1fr 1fr;gap:10px}.bd{padding:12px}.bd h3{font-size:1rem}.top span{display:none}.nl form{flex-direction:column}.nl .btn{height:50px}.fg{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.js .rv{opacity:1}}
