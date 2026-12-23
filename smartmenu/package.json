@@ -1,1 +1,0 @@
-{"scripts":{"start":"node server.js","qr":"node tools/gerar-qr.js"},"devDependencies":{"qrcode":"^1.5.4"}}
