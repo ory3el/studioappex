@@ -1,0 +1,20 @@
+{
+  "name": "smartmenu-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "qrcodes": "node gerar-qrcodes.mjs",
+    "vendor": "node preparar-vendor.mjs",
+    "test": "node --test testes/sessao.test.mjs && node testes/e2e.mjs",
+    "dev": "cd .. && wrangler pages dev . --port 8788 --compatibility-date=2026-01-01 --binding SESSION_SECRET=somente-desenvolvimento-local-0000000 --binding ADMIN_PASSWORD=admin-local"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0",
+    "lucide-static": "^1.95.0",
+    "playwright": "^1.63.0",
+    "pngjs": "^7.0.0",
+    "qr-scanner": "^1.4.2",
+    "qrcode": "^1.5.4",
+    "wrangler": "^4.177.0"
+  }
+}
